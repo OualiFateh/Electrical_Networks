@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Réseaux électriques L3</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10182b);--ink:light-dark(#14203a,#eaf0fb);--soft:light-dark(#4b5873,#b3bfd8);
+--line:light-dark(#c9d3e6,#34415f);--sky1:light-dark(#2451b7,#0d1a3d);--sky2:light-dark(#8fbdf2,#35589f);--steel:light-dark(#101a33,#070c1a);
+--red:light-dark(#c9252d,#ff7a7d);--onred:light-dark(#fff,#14203a);--panel:light-dark(#e8f0fc,#1a2541)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+header{background:linear-gradient(var(--sky1),var(--sky2));color:#fff;position:relative;overflow:hidden}
+.in{max-width:1040px;margin:0 auto;padding-inline:max(5vw,18px)}
+header .in{padding-top:clamp(30px,5vw,56px)}
+h1{font-size:clamp(34px,7vw,56px);line-height:1.05;margin:0 0 10px;letter-spacing:-.02em}
+header p{margin:0;font-size:18px}
+header svg{display:block;width:100%;height:max(170px,25vw);max-height:420px;margin-top:6px}
+main{padding-block:clamp(26px,4vw,48px)}
+section{margin-bottom:clamp(30px,4vw,48px)}
+h2{font-size:25px;line-height:1.15;margin:0 0 6px}
+section>p{margin:0 0 14px;color:var(--soft);max-width:62ch}
+a{color:inherit}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
+li a{display:flex;flex-direction:column;justify-content:center;min-height:68px;height:100%;padding:12px 16px;border:2px solid var(--line);border-radius:8px;text-decoration:none;font-weight:650}
+li a:hover{border-color:var(--ink)}
+li small{font-weight:400;font-size:14px;color:var(--soft)}
+#series a{background:var(--panel);border-color:transparent;font-size:22px;min-height:96px}
+#series a:hover{border-color:var(--ink)}
+#notes a{background:var(--red);border-color:var(--red);color:var(--onred);font-size:19px}
+#notes a:hover{border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+#acces{margin:0 0 clamp(26px,3.5vw,42px);padding:14px 18px;background:var(--sky1);color:#fff;border-radius:8px;max-width:none}
+#question li:first-child a{background:var(--ink);color:var(--bg);border-color:var(--ink);font-size:19px}
+#question a:hover{opacity:.85}
+#question li:first-child small{color:var(--bg);opacity:.85}
+#interro a{border-color:var(--red);font-size:19px}
+footer{border-top:1px solid var(--line);padding-block:20px;color:var(--soft);font-size:15px}
+</style>
+</head>
+<body>
+<header>
+  <div class="in">
+    <h1>Réseaux électriques</h1>
+    <p>Module UEF3111, Licence 3. Séries de TD, corrigés et notes.</p>
+  </div>
+  <svg viewBox="0 -10 1200 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <g id="pyl" fill="none" stroke="var(--steel)" stroke-width="5" stroke-linejoin="round">
+        <path d="M-34,0 L-11,-120 L-7,-232 L0,-252 L7,-232 L11,-120 L34,0 M-29,-26 L22,-62 M29,-26 L-22,-62 M-22,-62 L15,-98 M22,-62 L-15,-98 M-13,-110 L9,-150 M13,-110 L-9,-150 M-9,-150 L8,-188 M9,-150 L-8,-188"/>
+        <path d="M-9,-166 H-72 L-8,-184 M9,-166 H72 L8,-184 M-8,-208 H-54 L-6,-224 M8,-208 H54 L6,-224"/>
+        <path d="M-70,-166 v15 M70,-166 v15 M-52,-208 v15 M52,-208 v15" stroke="#fff" stroke-width="6"/>
+      </g>
+    </defs>
+    <path d="M0,232 Q180,178 400,222 T800,206 T1200,222 V290 H0Z" fill="var(--sky1)" opacity=".45"/>
+    <g fill="none" stroke="var(--steel)" stroke-width="2.5">
+      <path d="M-172,69 Q28,145 228,69 Q428,145 628,69 Q800,150 954,142 Q1000,176 1060,200"/>
+      <path d="M-190,111 Q10,187 210,111 Q410,187 610,111 Q780,186 943,168 Q1000,196 1060,212"/>
+      <path d="M-68,69 Q132,145 332,69 Q532,145 732,69 Q880,146 1018,142 Q1036,170 1060,200"/>
+      <path d="M-50,111 Q150,187 350,111 Q550,187 750,111 Q890,182 1029,168 Q1042,190 1060,212"/>
+    </g>
+    <path d="M0,262 Q300,236 620,258 T1200,252 V290 H0Z" fill="var(--steel)"/>
+    <use href="#pyl" transform="translate(280 262)"/>
+    <use href="#pyl" transform="translate(680 262)"/>
+    <use href="#pyl" transform="translate(986 262) scale(.62)"/>
+    <g fill="var(--steel)"><path d="M1060,262 V196 L1104,166 L1148,196 V262Z"/><rect x="1128" y="164" width="10" height="26"/></g>
+    <g fill="#ffd9d4"><rect x="1076" y="206" width="18" height="18"/><rect x="1112" y="206" width="18" height="18"/></g>
+  </svg>
+</header>
+
+<main class="in">
+  <p id="acces"><strong>Connexion obligatoire.</strong> Pour ouvrir les documents, connectez-vous à Google avec votre adresse universitaire donnée par l’Université de Béjaïa. Une adresse Gmail personnelle ne marche pas.</p>
+
+  <section id="series">
+    <h2>Séries de TD</h2>
+    <p>Énoncés et corrections.</p>
+    <ul>
+      <li><a href="https://drive.google.com/drive/folders/1L1luF8WEqB4XmnVJzpj7K60J30dQgFE9">Série I</a></li>
+      <li><a href="https://drive.google.com/drive/folders/1at03R9i65JXZ7a5Gh2XILP-lhjN1MF6D">Série II</a></li>
+      <li><a href="https://drive.google.com/drive/folders/1WNvFDCITGeipYI0Ws-PSKwRxqsOcL6a-">Série III</a></li>
+      <li><a href="https://drive.google.com/drive/folders/1AnDlv4MniCyQvYqSFMOQ3peHBwtfOTE3">Série IV</a></li>
+    </ul>
+  </section>
+
+  <section id="interro">
+    <h2>Corrigés des interrogations</h2>
+    <p>Choisissez votre groupe.</p>
+    <ul>
+      <li><a href="https://drive.google.com/drive/folders/1xnP_jTjbjiX46jyBAeA4JJdhSzj59KKY">Groupe 4</a></li>
+      <li><a href="https://drive.google.com/drive/folders/1VUP2qV1jVvL_fesPGktrcmnJ1S7o9N5z">Groupe 7</a></li>
+      <li><a href="https://drive.google.com/drive/folders/1UEJvDv5hcxlzlLFidW-RO3jhkeuyvlmN">Groupe 9</a></li>
+    </ul>
+  </section>
+
+  <section id="notes">
+    <h2>Notes</h2>
+    <p>Interrogations et examen : choisissez votre groupe.</p>
+    <ul>
+      <li><a href="https://drive.google.com/drive/folders/1ZxBTddKgt5uvbvkl1MdvYE957-nY4mjX">Groupe 4</a></li>
+      <li><a href="https://drive.google.com/drive/folders/1h_jzdV7se1it9Fhor_66TgiTPvHy8CbG">Groupe 7</a></li>
+      <li><a href="https://drive.google.com/drive/folders/1HzHFQaHlGdkQUKV9NkfAWBZYjE7FTsmQ">Groupe 9</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Cours et documents</h2>
+    <p>Pour réviser et aller plus loin.</p>
+    <ul>
+      <li><a href="https://drive.google.com/drive/folders/1oWOjSoY5XwA4KX2ICTPxS0gc9MqXgumi">Cours</a></li>
+      <li><a href="https://drive.google.com/drive/folders/1pbN6tandHrDwtcrKw4Fasf6SRJS4-0FO">Résumé</a></li>
+      <li><a href="https://drive.google.com/drive/folders/12dt2q0m2eyvVraYzCHKIv2F85al5i-18">Livres et bonus</a></li>
+      <li><a href="https://drive.google.com/drive/folders/1bByw1uJoh6GR5f8JQos2XFAmysMNgyDj">Tout le dossier</a></li>
+    </ul>
+  </section>
+
+  <section id="question">
+    <h2>Une question ?</h2>
+    <p>Remplissez le formulaire avec votre compte universitaire. Je réponds par e-mail.</p>
+    <ul>
+      <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSfUZ6eKJEY-pSkLse629WRZMH2GkTD5M3UsZKpdL_Vjl6DRGA/viewform">Poser une question <small>Formulaire Google</small></a></li>
+      <li><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#102;&#97;&#116;&#101;&#104;&#46;&#111;&#117;&#97;&#108;&#105;&#64;&#117;&#110;&#105;&#118;&#45;&#98;&#101;&#106;&#97;&#105;&#97;&#46;&#100;&#122;?subject=Question%20R%C3%A9seaux%20%C3%A9lectriques%20UEF3111">Écrire un e-mail <small>&#102;&#97;&#116;&#101;&#104;&#46;&#111;&#117;&#97;&#108;&#105;&#64;&#117;&#110;&#105;&#118;&#45;&#98;&#101;&#106;&#97;&#105;&#97;&#46;&#100;&#122;</small></a></li>
+    </ul>
+  </section>
+</main>
+
+<footer><div class="in">Fateh Ouali, Université de Béjaïa · &#102;&#97;&#116;&#101;&#104;&#46;&#111;&#117;&#97;&#108;&#105;&#64;&#117;&#110;&#105;&#118;&#45;&#98;&#101;&#106;&#97;&#105;&#97;&#46;&#100;&#122;</div></footer>
+</body>
+</html>
